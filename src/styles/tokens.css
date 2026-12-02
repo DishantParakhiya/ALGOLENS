@@ -1,0 +1,167 @@
+/* AlgoLens design tokens — mirror of DESIGN.md. Do not add values here that are not in DESIGN.md. */
+
+:root {
+  color-scheme: light;
+
+  /* core */
+  --primary: #101b2d;
+  --on-primary: #ffffff;
+  --primary-hover: #26334a;
+  --secondary: #2f5bea;
+  --bg: #eceff3;
+  --surface: #ffffff;
+  --surface-2: #f5f7fa;
+  --surface-3: #e3e8ee;
+  --ink: #101b2d;
+  --ink-2: #47536a;
+  --ink-3: #5f6b82;
+  --line: #d3dae3;
+  --line-strong: #b9c3d0;
+  --success: #0e9f6e;
+  --warning: #e09a00;
+  --error: #d9435e;
+  --error-text: #b42343;
+
+  /* stage states */
+  --idle: #c2ccd9;
+  --idle-ink: #5f6b82;
+  --compare: #f2a900;
+  --write: #e5486d;
+  --wall: #8b95a7;
+  --path: #101b2d;
+
+  /* spectrum stops (also mirrored in core/spectrum.ts) */
+  --sp-0: #5148d9;
+  --sp-1: #2f80ed;
+  --sp-2: #11a6a6;
+  --sp-3: #2fb36a;
+  --sp-4: #9cc42a;
+
+  /* type */
+  --font-ui: 'Archivo', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --fs-hero: clamp(44px, 6.2vw, 84px);
+  --fs-h1: 39px;
+  --fs-h2: 25px;
+  --fs-h3: 20px;
+  --fs-body: 16px;
+  --fs-ui: 14px;
+  --fs-small: 13px;
+  --fs-micro: 12px;
+  --fs-code: 13px;
+
+  /* space */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s7: 32px;
+  --s8: 40px;
+  --s9: 48px;
+  --s10: 64px;
+  --s11: 96px;
+
+  /* radius */
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+
+  /* elevation */
+  --shadow-pop: 0 1px 2px rgb(16 27 45 / 0.06), 0 12px 28px -10px rgb(16 27 45 / 0.22);
+  --shadow-modal: 0 30px 80px -20px rgb(16 27 45 / 0.45);
+  --scrim: rgb(11 17 32 / 0.45);
+
+  /* motion */
+  --dur-1: 120ms;
+  --dur-2: 220ms;
+  --dur-3: 420ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* layout */
+  --topbar-h: 60px;
+  --sidebar-w: 248px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --primary: #e9eef6;
+    --on-primary: #0b1120;
+    --primary-hover: #ffffff;
+    --secondary: #8aa8ff;
+    --bg: #0b1120;
+    --surface: #121a2c;
+    --surface-2: #172135;
+    --surface-3: #202c44;
+    --ink: #e9eef6;
+    --ink-2: #a8b3c6;
+    --ink-3: #8c99b0;
+    --line: #24304a;
+    --line-strong: #34425f;
+    --success: #34d399;
+    --warning: #f5b021;
+    --error: #f2637c;
+    --error-text: #f7899c;
+    --idle: #33415e;
+    --idle-ink: #8c99b0;
+    --compare: #f5b021;
+    --write: #f2637c;
+    --wall: #5a6a8c;
+    --path: #ffffff;
+    --sp-0: #7c74f0;
+    --sp-1: #4c9af5;
+    --sp-2: #2cc2c0;
+    --sp-3: #4ccb84;
+    --sp-4: #b7db45;
+    --shadow-pop: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 28px -10px rgb(0 0 0 / 0.6);
+    --shadow-modal: 0 30px 80px -20px rgb(0 0 0 / 0.7);
+    --scrim: rgb(3 6 14 / 0.6);
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --primary: #e9eef6;
+  --on-primary: #0b1120;
+  --primary-hover: #ffffff;
+  --secondary: #8aa8ff;
+  --bg: #0b1120;
+  --surface: #121a2c;
+  --surface-2: #172135;
+  --surface-3: #202c44;
+  --ink: #e9eef6;
+  --ink-2: #a8b3c6;
+  --ink-3: #8c99b0;
+  --line: #24304a;
+  --line-strong: #34425f;
+  --success: #34d399;
+  --warning: #f5b021;
+  --error: #f2637c;
+  --error-text: #f7899c;
+  --idle: #33415e;
+  --idle-ink: #8c99b0;
+  --compare: #f5b021;
+  --write: #f2637c;
+  --wall: #5a6a8c;
+  --path: #ffffff;
+  --sp-0: #7c74f0;
+  --sp-1: #4c9af5;
+  --sp-2: #2cc2c0;
+  --sp-3: #4ccb84;
+  --sp-4: #b7db45;
+  --shadow-pop: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 28px -10px rgb(0 0 0 / 0.6);
+  --shadow-modal: 0 30px 80px -20px rgb(0 0 0 / 0.7);
+  --scrim: rgb(3 6 14 / 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+  }
+}
